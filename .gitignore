@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+venv/
+.venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# Environment variables — NEVER commit secrets!
+.env
+.env.*
+
+# Node
+client/node_modules/
+client/dist/
+client/dist-ssr/
+client/.local
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,17 @@
+[
+  {
+    "task": "עבודה בdotnet",
+    "completed": false,
+    "subtasks": []
+  },
+  {
+    "task": "לכתוב לרופא שיניים",
+    "completed": false,
+    "subtasks": []
+  },
+  {
+    "task": "תפילת מעריב",
+    "completed": false,
+    "subtasks": []
+  }
+]
